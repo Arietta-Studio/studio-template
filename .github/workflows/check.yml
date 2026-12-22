@@ -1,0 +1,52 @@
+# Checks the template itself: its files parse, and nothing else crept in. It runs only in T-Connection's
+# template repository, so studios made from it (which add their own folders) are not checked.
+name: check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    if: github.repository == 'T-Connection/studio-template'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Only the template's files
+        run: |
+          printf '%s\n' .devcontainer/devcontainer.json .github/workflows/check.yml .gitignore AGENTS.md \
+            CLAUDE.md LICENSE Makefile README.md studio.yaml | sort > expected
+          git ls-files | sort > actual
+          diff -u expected actual || { echo "Only the template's files belong here (no code, no data)."; exit 1; }
+      - name: YAML and JSON parse
+        run: |
+          python3 -m venv /tmp/check && /tmp/check/bin/pip install --quiet pyyaml
+          /tmp/check/bin/python - <<'PY'
+          import json, yaml
+          settings = yaml.safe_load(open("studio.yaml"))
+          assert settings["type"] in ("content", "general", "coworker"), settings["type"]
+          assert settings["assistant"]["name"] and isinstance(settings["assistant"]["choose_own_name"], bool)
+          assert settings["owner"]["timezone"] and settings["voice_chat"]["languages"]
+          yaml.safe_load(open(".github/workflows/check.yml"))
+          container = json.load(open(".devcontainer/devcontainer.json"))
+          assert container["image"] == "ghcr.io/t-connection/studio:latest", container["image"]
+          assert open("CLAUDE.md").read() == "@AGENTS.md\n"
+          print("ok")
+          PY
+      - name: The Makefile, with and without the studio command
+        run: |
+          if make -s help 2>err.txt; then echo "make should fail without studio"; exit 1; fi
+          grep -q "The studio command is missing" err.txt
+          mkdir -p fake
+          printf 'help:\n\t@echo studio help\n' > fake/studio.mk
+          printf '#!/bin/sh\n[ "$1" = makefile ] && echo "%s/fake/studio.mk"\n' "$PWD" > fake/studio
+          chmod +x fake/studio
+          PATH="$PWD/fake:$PATH" make -s help | grep -q "studio help"
+      - name: No file over 500 lines
+        run: |
+          long=$(git ls-files | xargs wc -l | awk '$2 != "total" && $1 > 500 {print}')
+          if [ -n "$long" ]; then echo "$long"; exit 1; fi

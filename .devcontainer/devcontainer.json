@@ -1,0 +1,13 @@
+{
+	"name": "T-Connection Studio",
+	"image": "ghcr.io/t-connection/studio:latest",
+	"workspaceFolder": "/workspace",
+	"workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+	"mounts": [
+		"source=tc-studio-home-${devcontainerId},target=/home/vscode,type=volume"
+	],
+	"runArgs": ["--shm-size=2g"],
+	"remoteUser": "vscode",
+	"overrideCommand": false,
+	"shutdownAction": "none"
+}

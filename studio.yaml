@@ -1,0 +1,27 @@
+# Your studio's settings. Your assistant reads this file; change it here, or just ask your assistant.
+# Only what differs from the defaults goes here: everything else comes from the engine and from your
+# studio type's pack. Keys and passwords never go here: they live in secrets/ on your studio's computer.
+
+# What kind of studio this is. Your studio's computer sets it at sign-up, from what you told bot father.
+# A studio of several types lists them, its main one first: type: [content, general]. Adding a type later
+# adds its folders and deletes nothing.
+type: general  # content | general | coworker, or a list of them (the first is the main one)
+
+# Your studio's name, as you gave it to bot father.
+name: My Studio
+
+assistant:
+  # Your assistant's name. Erica unless you change it.
+  name: Erica
+  # true: your assistant picks a name for itself in your first conversation, then writes it above.
+  choose_own_name: false
+
+owner:
+  # Your time zone (a name like Europe/Vilnius or America/New_York). Reminders, schedules, posts and
+  # reports follow it.
+  timezone: UTC
+
+voice_chat:
+  # The languages you speak with your assistant, by text, voice notes and calls. The first one is used
+  # when it isn't clear which one you speak. en, de, lt, es, fr, it, pt.
+  languages: [en]

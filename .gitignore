@@ -1,0 +1,65 @@
+# Keys, logins and passwords: never in git. They live in secrets/ on your studio's computer.
+secrets/
+
+# Generated: statistics, logs, mail between agents, what apps keep
+data/
+
+# The engine's files, linked in from the studio's image (.studio), and caches
+.studio
+/node_modules/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Claude Code's local state (personal permissions, scheduled tasks, agents' worktrees)
+.claude/settings.local.json
+.claude/scheduled_tasks.json
+.claude/worktrees/
+
+# make test's throwaway accounts
+.smoke-test/
+
+# Rendered output and checks: large, and make render / make snapshot make them again
+accounts/*/videos/*/renders/
+accounts/*/videos/*/snapshots/
+accounts/*/videos/*/.hyperframes/artifacts/
+accounts/*/videos/*/assets/gpu/
+
+# Grabbed reference media: large and other people's work. The notes, transcripts and metadata stay.
+library/videos/*/video.mp4
+library/videos/*/audio.m4a
+library/videos/*/frames.jpg
+accounts/*/references/*/video.mp4
+accounts/*/references/*/audio.m4a
+accounts/*/references/*/frames.jpg
+
+# Audio, video, AI shots and 3D scenes of a content studio: never in git. The studio keeps them on its
+# computers; make save adds bigger files of any folder to that folder's own .gitignore.
+/accounts/**/*.[mM][pP]4
+/accounts/**/*.[mM][oO][vV]
+/accounts/**/*.[wW][eE][bB][mM]
+/accounts/**/*.[mM][kK][vV]
+/accounts/**/*.[aA][vV][iI]
+/accounts/**/*.[wW][aA][vV]
+/accounts/**/*.[mM][pP]3
+/accounts/**/*.[mM]4[aA]
+/accounts/**/*.[aA][aA][cC]
+/accounts/**/*.[fF][lL][aA][cC]
+/accounts/**/*.[oO][gG][gG]
+/accounts/**/*.[oO][pP][uU][sS]
+/accounts/**/*.[bB][lL][eE][nN][dD]
+/accounts/**/*.[zZ][iI][pP]
+/library/**/*.[mM][pP]4
+/library/**/*.[mM][oO][vV]
+/library/**/*.[wW][eE][bB][mM]
+/library/**/*.[mM][kK][vV]
+/library/**/*.[wW][aA][vV]
+/library/**/*.[mM][pP]3
+/library/**/*.[mM]4[aA]
+/library/**/*.[oO][gG][gG]
+/library/**/*.[oO][pP][uU][sS]
+/library/**/*.[zZ][iI][pP]
+
+# Apps: their kit comes from the engine; builds are made again; what they keep is in data/
+apps/*/kit/
+apps/*/target/
