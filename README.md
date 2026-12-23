@@ -86,7 +86,7 @@ adds its folders and deletes nothing.
 type: general            # content | general | coworker, or a list (the main one first)
 name: My Studio
 assistant:
-  name: Erica            # or let your assistant choose its own name
+  name:                  # none yet: you and your assistant choose one when you first talk
   choose_own_name: false
 owner:
   timezone: UTC          # like Europe/Vilnius
