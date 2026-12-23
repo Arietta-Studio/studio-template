@@ -29,7 +29,8 @@ jobs:
           import json, yaml
           settings = yaml.safe_load(open("studio.yaml"))
           assert settings["type"] in ("content", "general", "coworker"), settings["type"]
-          assert settings["assistant"]["name"] and isinstance(settings["assistant"]["choose_own_name"], bool)
+          assert settings["assistant"]["name"] is None  # chosen with the owner, never here
+          assert isinstance(settings["assistant"]["choose_own_name"], bool)
           assert settings["owner"]["timezone"] and settings["voice_chat"]["languages"]
           yaml.safe_load(open(".github/workflows/check.yml"))
           container = json.load(open(".devcontainer/devcontainer.json"))
