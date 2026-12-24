@@ -1,6 +1,9 @@
 <div align="center">
 
-# Arietta Studio
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arietta-Studio/.github/master/profile/assets/logo-dark.webp">
+  <img width="400" alt="Arietta Studio" src="https://raw.githubusercontent.com/Arietta-Studio/.github/master/profile/assets/logo-light.webp">
+</picture>
 
 **Your own AI studio, run from Telegram.**
 
@@ -8,11 +11,11 @@ You talk to your assistant in your own Telegram bot. It works on your studio's c
 and keeps everything it makes in your own private GitHub repository.
 
 [![Check](https://github.com/Arietta-Studio/studio-template/actions/workflows/check.yml/badge.svg)](https://github.com/Arietta-Studio/studio-template/actions/workflows/check.yml)
-[![GitHub template](https://img.shields.io/badge/GitHub-template-2ea44f?logo=github&logoColor=white)](https://github.com/Arietta-Studio/studio-template)
-[![Telegram](https://img.shields.io/badge/runs%20from-Telegram-26A5E4?logo=telegram&logoColor=white)](#start)
-[![Docker](https://img.shields.io/badge/image-ghcr.io%2Farietta--studio%2Fstudio-2496ED?logo=docker&logoColor=white)](https://github.com/orgs/Arietta-Studio/packages)
-[![Studio types](https://img.shields.io/badge/studios-content%20%7C%20general%20%7C%20co--worker-8957e5)](#studio-types)
-[![License](https://img.shields.io/badge/license-Arietta%20Studio-lightgrey)](LICENSE)
+[![GitHub template](https://img.shields.io/badge/GitHub-template-AF95C2?labelColor=141227&logo=github&logoColor=white)](https://github.com/Arietta-Studio/studio-template)
+[![Telegram](https://img.shields.io/badge/runs%20from-Telegram-417CA7?labelColor=141227&logo=telegram&logoColor=white)](#start)
+[![Docker](https://img.shields.io/badge/image-ghcr.io%2Farietta--studio%2Fstudio-417CA7?labelColor=141227&logo=docker&logoColor=white)](https://github.com/orgs/Arietta-Studio/packages)
+[![Studio types](https://img.shields.io/badge/studios-content%20%7C%20general%20%7C%20co--worker-AF95C2?labelColor=141227)](#studio-types)
+[![License](https://img.shields.io/badge/license-Arietta%20Studio-AF95C2?labelColor=141227)](LICENSE)
 
 [Start](#start) · [How it works](#how-it-works) · [Studio types](#studio-types) · [What's inside](#whats-inside) · [Working with your studio](#working-with-your-studio) · [Coming back](#coming-back)
 
