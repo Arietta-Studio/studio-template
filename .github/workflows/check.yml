@@ -1,4 +1,4 @@
-# Checks the template itself: its files parse, and nothing else crept in. It runs only in T-Connection's
+# Checks the template itself: its files parse, and nothing else crept in. It runs only in Arietta Studio's
 # template repository, so studios made from it (which add their own folders) are not checked.
 name: check
 
@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   check:
-    if: github.repository == 'T-Connection/studio-template'
+    if: github.repository == 'Arietta-Studio/studio-template'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -34,7 +34,7 @@ jobs:
           assert settings["owner"]["timezone"] and settings["voice_chat"]["languages"]
           yaml.safe_load(open(".github/workflows/check.yml"))
           container = json.load(open(".devcontainer/devcontainer.json"))
-          assert container["image"] == "ghcr.io/t-connection/studio:latest", container["image"]
+          assert container["image"] == "ghcr.io/arietta-studio/studio:latest", container["image"]
           assert open("CLAUDE.md").read() == "@AGENTS.md\n"
           print("ok")
           PY
