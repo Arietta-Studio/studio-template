@@ -1,7 +1,7 @@
-Copyright (c) 2026 Arietta Studio. All rights reserved, except as allowed below.
+Copyright (c) 2026 Arietta Studio, MB. All rights reserved, except as allowed below.
 
 The starting files of this repository (studio.yaml, Makefile, CLAUDE.md, AGENTS.md, .devcontainer/,
-.gitignore, README.md, this LICENSE and .github/) are provided by Arietta Studio for use with Arietta Studio.
+.gitignore, README.md, this LICENSE and .github/) are provided by Arietta Studio, MB for use with Arietta Studio.
 You may copy and change them for your own studio. You may not sell or publish them as a template or product of
 your own.
 
@@ -9,7 +9,7 @@ Everything you and your studio add to this repository (your settings, accounts, 
 other work) belongs to you.
 
 Arietta Studio's software (the engine, its packages and its container image) is not part of this
-repository. It is licensed separately and remains the property of Arietta Studio.
+repository. It is licensed separately and remains the property of Arietta Studio, MB.
 
-The files are provided "as is", without warranty of any kind. In no event is Arietta Studio liable for any
+The files are provided "as is", without warranty of any kind. In no event is Arietta Studio, MB liable for any
 claim, damages or other liability arising from them or their use.
