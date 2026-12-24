@@ -1,10 +1,10 @@
 {
-	"name": "T-Connection Studio",
-	"image": "ghcr.io/t-connection/studio:latest",
+	"name": "Arietta Studio",
+	"image": "ghcr.io/arietta-studio/studio:latest",
 	"workspaceFolder": "/workspace",
 	"workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
 	"mounts": [
-		"source=tc-studio-home-${devcontainerId},target=/home/vscode,type=volume"
+		"source=arietta-home-${devcontainerId},target=/home/vscode,type=volume"
 	],
 	"runArgs": ["--shm-size=2g"],
 	"remoteUser": "vscode",

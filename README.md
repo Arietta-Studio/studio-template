@@ -1,18 +1,18 @@
 <div align="center">
 
-# T-Connection Studio
+# Arietta Studio
 
 **Your own AI studio, run from Telegram.**
 
 You talk to your assistant in your own Telegram bot. It works on your studio's computer<br>
 and keeps everything it makes in your own private GitHub repository.
 
-[![Check](https://github.com/T-Connection/studio-template/actions/workflows/check.yml/badge.svg)](https://github.com/T-Connection/studio-template/actions/workflows/check.yml)
-[![GitHub template](https://img.shields.io/badge/GitHub-template-2ea44f?logo=github&logoColor=white)](https://github.com/T-Connection/studio-template)
+[![Check](https://github.com/Arietta-Studio/studio-template/actions/workflows/check.yml/badge.svg)](https://github.com/Arietta-Studio/studio-template/actions/workflows/check.yml)
+[![GitHub template](https://img.shields.io/badge/GitHub-template-2ea44f?logo=github&logoColor=white)](https://github.com/Arietta-Studio/studio-template)
 [![Telegram](https://img.shields.io/badge/runs%20from-Telegram-26A5E4?logo=telegram&logoColor=white)](#start)
-[![Docker](https://img.shields.io/badge/image-ghcr.io%2Ft--connection%2Fstudio-2496ED?logo=docker&logoColor=white)](https://github.com/orgs/T-Connection/packages)
+[![Docker](https://img.shields.io/badge/image-ghcr.io%2Farietta--studio%2Fstudio-2496ED?logo=docker&logoColor=white)](https://github.com/orgs/Arietta-Studio/packages)
 [![Studio types](https://img.shields.io/badge/studios-content%20%7C%20general%20%7C%20co--worker-8957e5)](#studio-types)
-[![License](https://img.shields.io/badge/license-T--Connection-lightgrey)](LICENSE)
+[![License](https://img.shields.io/badge/license-Arietta%20Studio-lightgrey)](LICENSE)
 
 [Start](#start) · [How it works](#how-it-works) · [Studio types](#studio-types) · [What's inside](#whats-inside) · [Working with your studio](#working-with-your-studio) · [Coming back](#coming-back)
 
@@ -28,7 +28,7 @@ and keeps everything it makes in your own private GitHub repository.
 
 | Step | What happens |
 |:---:|---|
-| **1** | **Sign up in Telegram with bot father**, T-Connection's sign-up bot. It asks what kind of studio you want, your assistant's name, your time zone and your languages. |
+| **1** | **Sign up in Telegram with bot father**, Arietta Studio's sign-up bot. It asks what kind of studio you want, your assistant's name, your time zone and your languages. |
 | **2** | **Choose your studio's computer.** Use your own for free (one install command; it runs in Docker), or rent one from us, paid monthly. |
 | **3** | **Get your own bot.** Bot father helps you make it. From then on your studio talks to you there. |
 | **4** | **Connect your accounts in your bot.** Sign in to GitHub with a code and pick your organization: your studio becomes a private repository there, made from this template. Then connect Claude, with your subscription or an API key. |
@@ -49,7 +49,7 @@ flowchart LR
     you(["You"]) -- "text, voice notes, calls" --> bot["Your Telegram bot"]
     bot --> computer["Your studio's computer<br/>(the studio's container image)"]
     computer -- "saves your work" --> repo[("Your private repository<br/>made from this template")]
-    computer -. "links, calls and apps<br/>through T-Connection's relay" .-> you
+    computer -. "links, calls and apps<br/>through Arietta Studio's relay" .-> you
 ```
 
 The studio's software is not in this repository. It comes as a container image and runs on your studio's
@@ -121,8 +121,8 @@ brings your studio back.
 
 ## License
 
-The starting files are T-Connection's, and what you and your studio add is yours. See [`LICENSE`](LICENSE).
+The starting files are Arietta Studio's, and what you and your studio add is yours. See [`LICENSE`](LICENSE).
 
 <div align="center">
-<sub>Made by <a href="https://github.com/T-Connection">T-Connection</a></sub>
+<sub>Made by <a href="https://github.com/Arietta-Studio">Arietta Studio</a></sub>
 </div>
