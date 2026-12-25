@@ -34,7 +34,7 @@ and keeps everything it makes in your own private GitHub repository.
 | **1** | **Open [@AriettaStudioBot](https://t.me/AriettaStudioBot) in Telegram** and press **Start**. This is bot father, our sign-up bot. It asks what kind of studio you want and what to call it. |
 | **2** | **Choose your studio's computer.** Use your own for free (a Mac, Windows or Linux computer that stays on; one line to paste, and it runs in Docker), or rent one from us, paid monthly. |
 | **3** | **Get your own bot.** Bot father helps you make it. From then on your studio talks to you there. |
-| **4** | **Sign in, in your own bot.** GitHub first, with a code: your studio becomes a private repository of yours, made from this template. Then Claude, with your Pro or Max plan or an API key. Last, one password for your vault. |
+| **4** | **Sign in, in your own bot.** GitHub first, with a code: your studio becomes a private repository of yours, made from this template. Then Claude, with a paid plan (Pro or higher) or an API key. Last, one password for your vault. |
 | **5** | **Start talking.** Your assistant says hello with a button to call it. You get to know each other, and pick its name and voice together. |
 
 ### First things to try
