@@ -31,11 +31,17 @@ and keeps everything it makes in your own private GitHub repository.
 
 | Step | What happens |
 |:---:|---|
-| **1** | **Sign up in Telegram with bot father**, Arietta Studio's sign-up bot. It asks what kind of studio you want, your assistant's name, your time zone and your languages. |
-| **2** | **Choose your studio's computer.** Use your own for free (one install command; it runs in Docker), or rent one from us, paid monthly. |
+| **1** | **Open [@AriettaStudioBot](https://t.me/AriettaStudioBot) in Telegram** and press **Start**. This is bot father, our sign-up bot. It asks what kind of studio you want and what to call it. |
+| **2** | **Choose your studio's computer.** Use your own for free (a Mac, Windows or Linux computer that stays on; one line to paste, and it runs in Docker), or rent one from us, paid monthly. |
 | **3** | **Get your own bot.** Bot father helps you make it. From then on your studio talks to you there. |
-| **4** | **Connect your accounts in your bot.** Sign in to GitHub with a code and pick your organization: your studio becomes a private repository there, made from this template. Then connect Claude, with your subscription or an API key. |
-| **5** | **Start talking.** Your assistant introduces itself and you're working. |
+| **4** | **Sign in, in your own bot.** GitHub first, with a code: your studio becomes a private repository of yours, made from this template. Then Claude, with a paid plan (Pro or higher) or an API key. Last, one password for your vault. |
+| **5** | **Start talking.** Your assistant says hello with a button to call it. You get to know each other, and pick its name and voice together. |
+
+### First things to try
+
+- 📞 **Call it.** Two minutes, and it knows who you are and what you need.
+- 📱 **Ask for a small app**: "Make me an app to track my expenses." It opens inside Telegram.
+- 🔌 **Connect something you use**: tap **Apps** in your bot, then **Integrations**.
 
 ### Computers to rent
 
@@ -119,7 +125,7 @@ Change it here, or just ask your assistant.
 ## Coming back
 
 Your studio is this repository and its vault. If your computer is gone (a new one, or a rental that ended),
-sign up again with bot father, choose **I have a studio** and pick your GitHub organization. The new computer
+open [@AriettaStudioBot](https://t.me/AriettaStudioBot) again, tap **I already have a studio**, then **Move it or bring it back**. The new computer
 brings your studio back.
 
 ## License
