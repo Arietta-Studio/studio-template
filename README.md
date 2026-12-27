@@ -41,7 +41,7 @@ and keeps everything it makes in your own private GitHub repository.
 
 - 📞 **Call it.** Two minutes, and it knows who you are and what you need.
 - 📱 **Ask for a small app**: "Make me an app to track my expenses." It opens inside Telegram.
-- 🔌 **Connect something you use**: tap **Apps** in your bot, then **Integrations**.
+- 🔌 **Connect something you use**: tap **Apps** in your bot, then **Store**.
 
 ### Computers to rent
 
