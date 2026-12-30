@@ -32,7 +32,7 @@ and keeps everything it makes in your own private GitHub repository.
 | Step | What happens |
 |:---:|---|
 | **1** | **Open [@AriettaStudioBot](https://t.me/AriettaStudioBot) in Telegram** and press **Start**. This is bot father, our sign-up bot. It asks what kind of studio you want and what to call it. |
-| **2** | **Choose your studio's computer.** Use your own for free (a Mac, Windows or Linux computer that stays on; one line to paste, and it runs in Docker), or rent one from us, paid monthly. |
+| **2** | **Choose your studio's computer.** Use your own, for free: a Mac, Windows or Linux computer that stays on. It's one line to paste, and your studio runs in Docker. |
 | **3** | **Get your own bot.** Bot father helps you make it. From then on your studio talks to you there. |
 | **4** | **Sign in, in your own bot.** GitHub first, with a code: your studio becomes a private repository of yours, made from this template. Then the AI your assistant thinks with: Claude, with a paid plan (Pro or higher) or an API key, or OpenAI or LITIT Inference, with an API key. Last, one password for your vault. |
 | **5** | **Start talking.** Your assistant says hello with a button to call it. You get to know each other, and pick its name and voice together. |
@@ -42,14 +42,6 @@ and keeps everything it makes in your own private GitHub repository.
 - 📞 **Call it.** Two minutes, and it knows who you are and what you need.
 - 📱 **Ask for a small app**: "Make me an app to track my expenses." It opens inside Telegram.
 - 🔌 **Connect something you use**: tap **Apps** in your bot, then **Store**.
-
-### Computers to rent
-
-| Size | CPU | GPU |
-|:---:|---|---|
-| **S** | 2 cores, 8 GB | NVIDIA RTX A5000, 24 GB |
-| **M** | 4 cores, 16 GB | NVIDIA A40, 48 GB |
-| **L** | 8 cores, 32 GB | NVIDIA A100, 80 GB |
 
 ## How it works
 
@@ -120,13 +112,13 @@ Change it here, or just ask your assistant.
 > [!IMPORTANT]
 > Keys, logins and passwords live in `secrets/` on your studio's computer, and generated data lives in `data/`.
 > Both are in `.gitignore`, so never add them to git. Big files (videos, audio, AI shots) stay on your studio's
-> computers too, so save the ones you want to keep before you stop a rented computer.
+> computer too, so copy the ones you want to keep before you move to another computer.
 
 ## Coming back
 
-Your studio is this repository and its vault. If your computer is gone (a new one, or a rental that ended),
-open [@AriettaStudioBot](https://t.me/AriettaStudioBot) again, tap **I already have a studio**, then **Move it or bring it back**. The new computer
-brings your studio back.
+Your studio is this repository and its vault. If your computer is gone, or you have a new one, open
+[@AriettaStudioBot](https://t.me/AriettaStudioBot) again, tap **I already have a studio**, then **Move it or bring it back**.
+The new computer brings your studio back.
 
 ## License
 
