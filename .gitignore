@@ -2,7 +2,7 @@
 secrets/
 
 # Generated: statistics, logs, mail between agents, what apps keep
-data/
+/data/
 
 # The engine's files, linked in from the studio's image (.studio), and caches
 .studio
