@@ -105,7 +105,8 @@ Change it here, or just ask your assistant.
   to GitHub as it goes, so you never need to touch the files.
 - 👀 **Want to look?** Ask your assistant for a VS Code link. It opens your studio in the browser on your
   phone or laptop.
-- 🛠️ **On your studio's computer**, `make help` shows every command.
+- 🛠️ **On your studio's computer**, `arietta help` shows how to start, stop, update or remove it. `arietta shell` opens a
+  terminal inside your studio: there `make help` shows every command.
 - 🐳 **In VS Code on your own computer**, open the folder and choose *Reopen in Container*. Docker must be
   running.
 
